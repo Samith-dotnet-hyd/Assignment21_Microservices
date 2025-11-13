@@ -1,0 +1,40 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/courses",
+      "UpstreamPathTemplate": "/courses",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5291
+        }
+      ],
+      "DownstreamScheme": "http"
+    },
+    {
+      "DownstreamPathTemplate": "/api/courses/{id}",
+      "UpstreamPathTemplate": "/courses/{id}",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5291
+        }
+      ],
+      "DownstreamScheme": "http"
+    },
+    {
+      "DownstreamPathTemplate": "/api/enrollments",
+      "UpstreamPathTemplate": "/enrollments",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5289
+        }
+      ],
+      "DownstreamScheme": "http"
+    }
+  ],
+  "GlobalConfiguration": {
+    "BaseUrl": "http://localhost:5078"
+  }
+}
